@@ -1,0 +1,24 @@
+- [x] Add image property to paintings array with placeholder
+- [x] Add related paintings array to each painting
+- [x] Add expandedPainting state
+- [x] Update handleBuyClick to toggle expansion instead of modal
+- [x] Modify product-card JSX to include img and expansion logic
+- [x] Remove modal code
+- [x] Update CSS for expanded cards
+- [x] Test expansion functionality
+- [x] Add selectedPainting, showBuyPopup, showCheckout states to App.js
+- [x] Modify Buy Now button onClick to set selectedPainting and toggle showBuyPopup
+- [x] Create src/components/BuyPopup.js component with painting details and buttons
+- [x] Create src/components/BuyPopup.css for popup styling
+- [x] Create src/components/Checkout.js component with form and summary
+- [x] Create src/components/Checkout.css for checkout styling
+- [x] Import and render BuyPopup and Checkout in App.js with animations
+- [x] Test popup and checkout flow
+- [x] Verify responsiveness and animations
+- [x] Modify sell form to include category selection (Sunsets, Abstract Art, Portraits)
+- [x] Add price input field to sell form
+- [x] Add optional image URL input to sell form
+- [x] Update handleSellSubmit to add new painting to appropriate category's related paintings
+- [x] Change paintings state to useState for dynamic updates
+- [x] Update rating display to show "No reviews yet" for new paintings without ratings
+- [x] Test the sell form functionality and painting addition
